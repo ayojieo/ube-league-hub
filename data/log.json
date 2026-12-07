@@ -63,5 +63,6 @@
 {"version": "1.61", "date": "2026-12-03", "change": "Injuries; news."},
 {"version": "1.62", "date": "2026-12-04", "change": "Injuries; news."},
 {"version": "1.63", "date": "2026-12-05", "change": "Injuries; news."},
-{"version": "1.64", "date": "2026-12-06", "change": "Injuries; news."}
+{"version": "1.64", "date": "2026-12-06", "change": "Injuries; news."},
+{"version": "1.65", "date": "2026-12-07", "change": "Hashtagbasketball stats refresh; NBA schedule; injuries; news."}
 ]
