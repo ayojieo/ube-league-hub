@@ -709,6 +709,8 @@
 {"date": "2026-12-10", "week": 8, "nba_team": "TOR", "opp": "MIL", "home": 0},
 {"date": "2026-12-10", "week": 8, "nba_team": "UTA", "opp": "LAL", "home": 0},
 {"date": "2026-12-10", "week": 8, "nba_team": "WAS", "opp": "IND", "home": 1},
+{"date": "2026-12-11", "week": 8, "nba_team": "BOS", "opp": "SAS", "home": 1},
+{"date": "2026-12-11", "week": 8, "nba_team": "SAS", "opp": "BOS", "home": 0},
 {"date": "2026-12-12", "week": 8, "nba_team": "ATL", "opp": "POR", "home": 0},
 {"date": "2026-12-12", "week": 8, "nba_team": "CHA", "opp": "WAS", "home": 0},
 {"date": "2026-12-12", "week": 8, "nba_team": "CLE", "opp": "GSW", "home": 1},
